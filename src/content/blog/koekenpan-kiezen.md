@@ -97,7 +97,7 @@ Wij koken thuis op een AEG-inductiekookplaat, dus deze vraag speelt bij ons ook.
 
 ## Met of zonder deksel?
 
-Bij een koekenpan zit niet altijd een deksel. Handig is het wel, bijvoorbeeld als je groenten nog even wilt laten garen of een ei wilt laten stollen. Wil je vaak eerst bakken en daarna laten sudderen, dan past een hapjespan misschien beter. Het verschil lees je in [welke pannen heb je écht nodig](/blog/basis-pannen/).
+Bij een koekenpan zit niet altijd een deksel. Handig is het wel, bijvoorbeeld als je groenten nog even wilt laten garen of een ei wilt laten stollen. Wil je vaak eerst bakken en daarna laten sudderen, dan past een [hapjespan](/hapjespannen/) misschien beter. Het verschil lees je in [welke pannen heb je écht nodig](/blog/basis-pannen/).
 
 ## Welke koekenpan past bij jou?
 
