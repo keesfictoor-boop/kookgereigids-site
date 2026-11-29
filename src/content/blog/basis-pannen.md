@@ -68,7 +68,7 @@ Wij wokken veel en koken graag uit de wereldkeuken. Dan hoort een wok er wat mij
 - Een **koekenpan** heeft een lage, vaak schuin oplopende rand. Daardoor kom je er makkelijk bij met een spatel en verdampt vocht snel. Dat helpt als je iets krokant wilt bakken.
 - Een **hapjespan** heeft een hogere, rechte rand en vaak een deksel. Daardoor past er meer in en spat er minder uit. Goed als je eerst iets aanbakt en het daarna laat sudderen in een saus.
 
-Vuistregel: **bakken = koekenpan, bakken én sudderen = hapjespan.** Heb je weinig ruimte? Dan kan een hapjespan met deksel een koekenpan voor een groot deel vervangen. Andersom lukt dat minder goed.
+Vuistregel: **bakken = koekenpan, bakken én sudderen = hapjespan.** Heb je weinig ruimte? Dan kan een hapjespan met deksel een koekenpan voor een groot deel vervangen. Andersom lukt dat minder goed. Waar je op let bij het kiezen, lees je in [hapjespan kiezen](/hapjespannen/).
 
 ## Koekenpan of wok?
 

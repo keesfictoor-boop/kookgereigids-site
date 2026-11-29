@@ -37,7 +37,7 @@
       "kort": "RVS-pannen met glazen deksels en afgietsysteem.",
       "winkel": "bol",
       "url": "https://www.bol.com/nl/nl/p/bk-q-linair-master-glas-pannenset-5-delig-glazen-deksel-veilig-afgietsysteem-inductie/9200000002757689/",
-      "afbeelding": "https://media.s-bol.com/Y3yZNBmzJ1XA/oZ2pgyj/550x333.jpg",
+      "afbeelding": null,
       "ean": "8718311003116"
     },
     "wmf-comfortline-5": {
@@ -382,6 +382,38 @@
       "url": "https://www.bol.com/nl/nl/p/isenvi-byron-gietijzeren-poffertjespan-met-e-book-24-cm-inductie-en-elektrisch-poffertjesmaker/9300000280622090/",
       "afbeelding": "https://media.s-bol.com/B5Ew6qB1MPPY/L8nnlXg/550x564.jpg",
       "ean": "6150705065027"
+    },
+    "demeyere-apollo7-sauteerpan-28": {
+      "naam": "Demeyere Apollo 7 sauteerpan 28 cm",
+      "kort": "RVS zonder coating, 4,8 liter, met tegengreep; deksel apart verkrijgbaar.",
+      "winkel": "bol",
+      "url": "https://www.bol.com/nl/nl/p/demeyere-apollo-lage-sauteuse-zonder-deksel-o-28-cm/9200000037101059/",
+      "afbeelding": "https://media.s-bol.com/grm3kmPrqWG/550x182.jpg",
+      "ean": "5412191444290"
+    },
+    "tefal-trattoria-hapjespan-28": {
+      "naam": "Tefal Trattoria hapjespan 28 cm",
+      "kort": "Gegoten aluminium met antiaanbaklaag en aluminium deksel; ook voor inductie.",
+      "winkel": "bol",
+      "url": "https://www.bol.com/nl/nl/p/tefal-trattoria-hapjespan-o28-cm-deksel/9200000119998900/",
+      "afbeelding": "https://media.s-bol.com/o66Ej74Plk9z/qQZ39OR/550x273.jpg",
+      "ean": "3168430291669"
+    },
+    "zwilling-peak-hapjespan-26": {
+      "naam": "Zwilling Peak hapjespan 26 cm",
+      "kort": "Keramische antiaanbaklaag met honingraat van RVS, 3,8 liter, glazen deksel.",
+      "winkel": "bol",
+      "url": "https://www.bol.com/nl/nl/p/zwilling-peak-3-laags-hapjespan-26cm-3-8l/9300000269828991/",
+      "afbeelding": "https://media.s-bol.com/Z71VxLq3V7QR/nRonkvD/550x550.jpg",
+      "ean": "4009839703485"
+    },
+    "maysternya-gietijzer-sauteerpan-28": {
+      "naam": "Maysternya gietijzeren sauteerpan 28 cm",
+      "kort": "Kaal gietijzer, 6 cm diep; zelf inbranden en met de hand afwassen.",
+      "winkel": "bol",
+      "url": "https://www.bol.com/nl/nl/p/maysternya-koekenpan-gietijzer-o-28-x-6-cm-gietijzeren-pan-voor-alle-warmtebronnen-metalen-handvat-zwart/9300000151084598/",
+      "afbeelding": "https://media.s-bol.com/B4NJn0mK8nXo/1r22V5m/550x550.jpg",
+      "ean": "8720587217517"
     }
   }
 }

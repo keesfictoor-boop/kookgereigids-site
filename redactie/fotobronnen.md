@@ -170,3 +170,12 @@ Afgewezen gietijzeren-pan-wat-niet (25-11-2026): 10478953 (oogt als gegenereerd 
 | aangebrand-grof-zout.jpg | 3200951 | congerdesign | aangebrande-pan-schoonmaken |
 
 Afgewezen aangebrande-pan-schoonmaken (27-11-2026): 327985 (leesbaar merk op de afwasmiddelfles en een deksel), 1417457 (kleine merktekst op het afwasmandje). 4229579 al eerder gebruikt. Bij 1840424 is niet zeker of de pannen van RVS of aluminium zijn; alt-tekst 'metalen kookpannen'. Bij 6075570 noemen de tags zowel zuiveringszout als natriumcarbonaat; alt-tekst 'zuiveringszout'.
+
+| Bestand (public/assets/) | Pixabay-id | Fotograaf | Gebruikt op |
+|---|---|---|---|
+| hapjespan-groenten-handgrepen.jpg | 2776735 | Engin_Akyurt | hapjespannen (gids, hoofdfoto) |
+| eenpansgerecht-aardappel-gehakt.jpg | 7594252 | jhenning | hapjespannen (gids) |
+| pan-antiaanbak-vlees-champignons.jpg | 6670835 | planet_fox | hapjespannen (gids) |
+| gietijzer-pan-shakshuka.jpg | 6238787 | oraswet | hapjespannen (gids) |
+
+Afgewezen hapjespannen (29-11-2026): 554068 al eerder gebruikt; 2618192, 5342898, 1835631 en 8027678 al eerder gebruikt (niet opgehaald). Op 2776735 is de pan ovaal met twee grepen; alt-tekst noemt geen hapjespan of materiaal. Bij 6238787 is niet zeker of de pan van gietijzer of plaatstaal is; alt-tekst 'zwarte ijzeren pan'. Bij 6670835 lijkt de pan een antiaanbaklaag te hebben (gespikkeld grijs).
