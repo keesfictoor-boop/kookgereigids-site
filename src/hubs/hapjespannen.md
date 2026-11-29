@@ -1,7 +1,7 @@
 ---
 title: "Hapjespan kiezen: materiaal, maat, deksel en inductie"
 description: "Welke hapjespan past bij jou? Het verschil met een koekenpan en braadpan, RVS, antiaanbak, keramisch of gietijzer, 24 of 28 cm, deksel, inductie en elektrisch."
-intro: "Een hapjespan is een brede pan met een hoge, rechte rand en meestal een deksel. Je bakt er iets in aan en laat het daarna in dezelfde pan sudderen. Voor twee à drie personen is 24 cm genoeg, voor een gezin van vier 28 cm. Kies RVS als je een pan zonder laag wilt die lang meegaat, en een antiaanbaklaag als je vooral makkelijk wilt bakken en schoonmaken."
+intro: "Een hapjespan is een brede pan met een hoge, rechte rand en meestal een deksel: je bakt erin aan en laat het gerecht daarna in dezelfde pan sudderen. Voor twee à drie personen is 24 cm genoeg, voor een gezin van vier 28 cm. Kies RVS als je een pan zonder laag wilt die lang meegaat, en een antiaanbaklaag als je vooral makkelijk wilt bakken en schoonmaken."
 updatedDate: "2026-11-29"
 readingTime: 9
 image: "/assets/hapjespan-groenten-handgrepen.jpg"
@@ -65,7 +65,7 @@ Het verschil tussen de materialen zelf lees je in [RVS, gietijzer of aluminium](
 
 RVS (roestvrij staal) heeft geen antiaanbaklaag die kan slijten. Je kunt er een metalen spatel in gebruiken, en krasjes kunnen geen kwaad. Een goede RVS-pan heeft een dikke bodem met een laag aluminium erin. Die verdeelt de warmte, zodat de saus niet in het midden aanbrandt.
 
-Het nadeel: eten kan aanbakken. Dat voorkom je door de pan op middelhoog vuur warm te laten worden, samen met de olie of boter. Leg vlees of groenten erin en laat ze even liggen. Zodra er een bruin korstje is, laten ze vanzelf los. Wat toch aan de bodem blijft zitten, los je op met een scheut bouillon of wijn. Dat is meteen de basis voor je saus. Meer over bakken in RVS lees je bij de [koekenpan kiezen](/blog/koekenpan-kiezen/).
+Het nadeel: eten kan aanbakken. Dat voorkom je door de pan op middelhoog vuur warm te laten worden, samen met de olie of boter. Leg vlees of groenten erin en laat ze even liggen. Zodra er een bruin korstje is, laten ze vanzelf los. Meer over bakken in RVS lees je bij de [koekenpan kiezen](/blog/koekenpan-kiezen/).
 
 [[product:demeyere-apollo7-sauteerpan-28]]
 
@@ -77,7 +77,7 @@ De meeste hapjespannen in de winkel zijn van aluminium met een antiaanbaklaag. Z
 
 ### Keramisch: zonder PTFE, wel korter mee
 
-Een keramische laag is een antiaanbaklaag zonder PTFE (de stof die je kent als teflon). Eten laat in het begin goed los. In labtests liet een keramische laag eten wel minder goed los dan een PTFE-laag, en werkte hij na slijtage sneller minder goed. Reken er dus op dat een keramische pan eerder aan vervanging toe is. Bak op laag tot middelhoog vuur, laat de pan afkoelen voor je hem afwast en gebruik een zachte spons. Meer daarover lees je bij de [keramische koekenpan](/blog/koekenpan-keramisch/).
+Een keramische laag is een antiaanbaklaag zonder PTFE (de stof die je kent als teflon). Eten laat in het begin goed los. Toch laat eten op een keramische laag meestal minder goed los dan op een gewone antiaanbaklaag, en na slijtage gaat dat sneller achteruit. Een keramische pan is daardoor waarschijnlijk eerder aan vervanging toe. Bak op laag tot middelhoog vuur, laat de pan afkoelen voor je hem afwast en gebruik een zachte spons. Meer daarover lees je bij de [keramische koekenpan](/blog/koekenpan-keramisch/).
 
 Er zijn ook pannen met een keramische laag tussen een honingraat van RVS. Die zijn steviger tegen krassen, maar het blijft een laag die kan slijten.
 
@@ -123,7 +123,7 @@ Let ook op de bodem. Kies een kookzone die ongeveer even groot is als de bodem v
 
 Een elektrische hapjespan heeft een eigen verwarming en een stekker. Je hebt dus geen kookplaat nodig. De warmte stel je in met een thermostaat aan het snoer, vaak in een paar standen. Het deksel heeft meestal een gaatje waar de stoom uit kan.
 
-Dat is handig als extra pan: op een verjaardag houd je er hapjes in warm op tafel, en als je kookplaat vol staat, maak je er een eenpansgerecht in. Ook op een camping met stroom kun je ermee koken. Elektrische hapjespannen zijn meestal groot, met een deksel van 30 of 40 cm. Het nadeel: hij neemt veel ruimte in de kast in, en hij heeft meestal een antiaanbaklaag. Voor dagelijks koken op een gewone kookplaat is een gewone hapjespan praktischer. Volg voor het schoonmaken de handleiding.
+Dat is handig als extra pan: op een verjaardag houd je er hapjes in warm op tafel, en als je kookplaat vol staat, maak je er een eenpansgerecht in. Elektrische hapjespannen zijn meestal groot, met een deksel van 30 of 40 cm. Het nadeel: hij neemt veel ruimte in de kast in, en hij heeft meestal een antiaanbaklaag. Voor dagelijks koken op een gewone kookplaat is een gewone hapjespan praktischer. Volg voor het schoonmaken de handleiding.
 
 ## Zit er PFAS in een hapjespan?
 
@@ -147,12 +147,12 @@ Deze vier pannen verschillen in materiaal, zodat je ziet wat elke keuze betekent
 | Demeyere Apollo 7 | RVS zonder laag | 28 cm, 4,8 l | apart te koop | ja | ja |
 | Tefal Trattoria | aluminium met antiaanbaklaag | 28 cm | aluminium, erbij | ja | tot 250 °C |
 | Zwilling Peak | keramische laag in RVS-honingraat | 26 cm, 3,8 l | glas, erbij | ja | tot 200 °C |
-| Maysternya | kaal gietijzer | 28 cm, 6 cm diep | geen | ja | ja, ook barbecue |
+| Maysternya | kaal gietijzer | 28 cm, 6 cm diep | geen | ja | niet vermeld; wel barbecue |
 
 - De **Demeyere** heeft een lange steel met een greep aan de overkant. Hij weegt ruim 2 kilo zonder deksel. Hij komt uit dezelfde reeks als onze wok, maar ook deze pan heb ik niet getest.
-- De **Tefal** is van gegoten aluminium met een dikke bodem en werkt ook op inductie. Volgens de maker is hij bedoeld voor vier personen.
+- De **Tefal** is van gegoten aluminium met een dikke bodem en werkt ook op inductie. Hij is bedoeld voor vier personen.
 - De **Zwilling** heeft een keramische laag waar je volgens de maker ook met metaal in mag werken. Hij mag in de vaatwasser.
-- De **Maysternya** brand je zelf in voor je hem gebruikt. Met 6 cm is de rand wat lager dan bij de andere drie.
+- De **Maysternya** brand je zelf in voor je hem gebruikt. De rand is 6 cm hoog.
 
 ## Welke hapjespan past bij jou?
 
