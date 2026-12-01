@@ -99,7 +99,7 @@ De maat staat op de pan als de doorsnede aan de bovenkant. Bij een hapjespan sch
 | 28 cm | een gezin van vier; de standaardmaat |
 | 32 cm of groter | grote porties of bezoek; check of hij op je grootste kookzone past |
 
-Kijk ook naar de hoogte van de rand. Een diepe pan van 24 cm bevat soms meer dan een ondiepe van 26 cm. Staat de inhoud in liters vermeld, vergelijk dan daarop.
+Kijk ook naar de hoogte van de rand. Een diepe pan van 24 cm bevat soms meer dan een ondiepe van 26 cm. Staat de inhoud in liters vermeld, vergelijk dan daarop. Meer over liters, bodem en kookzone per maat lees je in [hapjespan 24, 28 of 32 cm](/blog/hapjespan-maat/).
 
 Met z'n vieren, zoals bij ons, zit je met 28 cm goed.
 

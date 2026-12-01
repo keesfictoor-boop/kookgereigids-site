@@ -228,7 +228,7 @@
       "kort": "Hard geanodiseerd aluminium met keramische laag; RVS-greep; oven tot 220 °C.",
       "winkel": "bol",
       "url": "https://www.bol.com/nl/nl/p/greenpan-venice-koekenpan-28cm/9200000117513192/",
-      "afbeelding": "https://media.s-bol.com/ZNMwAZrGWW2/550x550.jpg",
+      "afbeelding": null,
       "ean": "4895156639923"
     },
     "demeyere-ceraforce-koekenpan-28": {
@@ -396,7 +396,7 @@
       "kort": "Gegoten aluminium met antiaanbaklaag en aluminium deksel; ook voor inductie.",
       "winkel": "bol",
       "url": "https://www.bol.com/nl/nl/p/tefal-trattoria-hapjespan-o28-cm-deksel/9200000119998900/",
-      "afbeelding": "https://media.s-bol.com/o66Ej74Plk9z/qQZ39OR/550x273.jpg",
+      "afbeelding": null,
       "ean": "3168430291669"
     },
     "zwilling-peak-hapjespan-26": {
@@ -414,6 +414,30 @@
       "url": "https://www.bol.com/nl/nl/p/maysternya-koekenpan-gietijzer-o-28-x-6-cm-gietijzeren-pan-voor-alle-warmtebronnen-metalen-handvat-zwart/9300000151084598/",
       "afbeelding": "https://media.s-bol.com/B4NJn0mK8nXo/1r22V5m/550x550.jpg",
       "ean": "8720587217517"
+    },
+    "demeyere-5plus-hapjespan-24": {
+      "naam": "Demeyere 5-Plus hapjespan 24 cm",
+      "kort": "RVS zonder laag, 2,8 liter, met deksel; voor 2 à 3 personen, ook voor inductie en oven.",
+      "winkel": "bol",
+      "url": "https://www.bol.com/nl/nl/p/demeyere-5-plus-lage-sauteuse-m-deksel-24cm/9200000100843775/",
+      "afbeelding": "https://media.s-bol.com/RBgpkBPyNg7O/66npll/550x488.jpg",
+      "ean": "5412191184257"
+    },
+    "bk-enjoy-hapjespan-28": {
+      "naam": "BK Enjoy hapjespan 28 cm",
+      "kort": "Aluminium met keramische laag, 3,4 liter, glazen deksel; inductie, oven tot 160 °C.",
+      "winkel": "bol",
+      "url": "https://www.bol.com/nl/nl/p/bk-enjoy-hapjespan-o-28cm-deksel-pfas-vrij-zwart-koelgreep-ovenbestendig-tot-160/9300000196237263/",
+      "afbeelding": "https://media.s-bol.com/4rLoNoZjmv3V/yP59OpE/550x522.jpg",
+      "ean": "4894871054561"
+    },
+    "swisshaus-hapjespan-32": {
+      "naam": "Swiss Haus hapjespan 32 cm",
+      "kort": "Gegoten aluminium met keramische laag, 5,5 liter, glazen deksel; inductie, oven tot 160 °C.",
+      "winkel": "bol",
+      "url": "https://www.bol.com/nl/nl/p/swiss-haus-blc32b-hapjespan-inductie-met-deksel-o-32-cm-5-5-liter-pfas-vrij-hapjespannen-voor-alle-warmtebronnen-braadpan-met-sapphire-antiaanbaklaag-zwart/9300000263279407/",
+      "afbeelding": "https://media.s-bol.com/N3ROVYM37xXz/qQD8Y93/550x421.jpg",
+      "ean": "5407011644653"
     }
   }
 }

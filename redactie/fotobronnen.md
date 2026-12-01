@@ -179,3 +179,11 @@ Afgewezen aangebrande-pan-schoonmaken (27-11-2026): 327985 (leesbaar merk op de 
 | gietijzer-pan-shakshuka.jpg | 6238787 | oraswet | hapjespannen (gids) |
 
 Afgewezen hapjespannen (29-11-2026): 554068 al eerder gebruikt; 2618192, 5342898, 1835631 en 8027678 al eerder gebruikt (niet opgehaald). Op 2776735 is de pan ovaal met twee grepen; alt-tekst noemt geen hapjespan of materiaal. Bij 6238787 is niet zeker of de pan van gietijzer of plaatstaal is; alt-tekst 'zwarte ijzeren pan'. Bij 6670835 lijkt de pan een antiaanbaklaag te hebben (gespikkeld grijs).
+
+| Bestand (public/assets/) | Pixabay-id | Fotograaf | Gebruikt op |
+|---|---|---|---|
+| hapjespan-maat-vlees-aanbraden.jpg | 3267631 | Zichrini | hapjespan-maat (hoofdfoto) |
+| hapjespan-maat-kleine-pan.jpg | 4943626 | AmalsGrafiska | hapjespan-maat |
+| hapjespan-maat-grote-pan.jpg | 3225604 | JoanjoCastello | hapjespan-maat |
+
+Afgewezen hapjespan-maat (01-12-2026): 1271991, 4970255 en 4343863 al eerder gebruikt; 2011373, 4790487 en 4820682 (geen pan, woestijnbeeld); 4652507 (barbecue, geen hapjespan). Op 3267631 lijkt de pan eerder een lage kookpan met twee grepen; alt-tekst 'pan met hoge rand'. 3225604 is een paellapan; alt-tekst 'grote, brede pan met twee grepen'; op de achtergrond een groene plastic tas zonder leesbare tekst. 4943626 is een kleine ijzeren pan met steel; alt-tekst noemt geen materiaal.
