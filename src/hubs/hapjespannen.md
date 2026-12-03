@@ -113,7 +113,7 @@ Wil je een gerecht afmaken in de oven, kijk dan tot welke temperatuur dat mag. P
 
 ## Een hapjespan voor inductie
 
-Wij koken op een AEG-inductiekookplaat. Op inductie werkt alleen een pan met een magnetische bodem. RVS met een goede bodem en gietijzer werken bijna altijd. Een aluminium pan alleen als er een stalen plaat in de bodem zit. Er zijn nog steeds aluminium hapjespannen die niet op inductie werken, dus kijk het na in de productinformatie. Twijfel je bij een pan die je al hebt, doe dan de [magneettest](/blog/pannen-inductie/).
+Wij koken op een AEG-inductiekookplaat. Op inductie werkt alleen een pan met een magnetische bodem. RVS met een goede bodem en gietijzer werken bijna altijd. Een aluminium pan alleen als er een stalen plaat in de bodem zit. Er zijn nog steeds aluminium hapjespannen die niet op inductie werken, dus kijk het na in de productinformatie. Twijfel je bij een pan die je al hebt, doe dan de [magneettest](/blog/pannen-inductie/). Waar je op let bij een hapjespan van 28 cm op inductie, lees je in [hapjespan voor inductie](/blog/hapjespan-inductie/).
 
 Let ook op de bodem. Kies een kookzone die ongeveer even groot is als de bodem van de pan. Is de zone veel kleiner, dan wordt vooral het midden heet en brandt daar sneller iets aan. Een dikke bodem helpt ook om [kromtrekken](/blog/pan-trekt-krom/) te voorkomen: een pan die bol staat, maakt op inductie minder goed contact.
 

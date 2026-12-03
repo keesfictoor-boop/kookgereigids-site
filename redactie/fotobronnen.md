@@ -187,3 +187,12 @@ Afgewezen hapjespannen (29-11-2026): 554068 al eerder gebruikt; 2618192, 5342898
 | hapjespan-maat-grote-pan.jpg | 3225604 | JoanjoCastello | hapjespan-maat |
 
 Afgewezen hapjespan-maat (01-12-2026): 1271991, 4970255 en 4343863 al eerder gebruikt; 2011373, 4790487 en 4820682 (geen pan, woestijnbeeld); 4652507 (barbecue, geen hapjespan). Op 3267631 lijkt de pan eerder een lage kookpan met twee grepen; alt-tekst 'pan met hoge rand'. 3225604 is een paellapan; alt-tekst 'grote, brede pan met twee grepen'; op de achtergrond een groene plastic tas zonder leesbare tekst. 4943626 is een kleine ijzeren pan met steel; alt-tekst noemt geen materiaal.
+
+| Bestand (public/assets/) | Pixabay-id | Fotograaf | Gebruikt op |
+|---|---|---|---|
+| hapjespan-inductie-paprika.jpg | 1816721 | agamaszota | hapjespan-inductie (hoofdfoto) |
+| hapjespan-inductie-erwten.jpg | 2480591 | Ajay_Photography | hapjespan-inductie |
+| hapjespan-inductie-champignons.jpg | 2424510 | agamaszota | hapjespan-inductie |
+| hapjespan-inductie-kipcurry.jpg | 4472507 | RitaE | hapjespan-inductie |
+
+Afgewezen hapjespan-inductie (03-12-2026): 2568486, 3597348, 4482643, 338139 en 820012 al eerder gebruikt; 3504372 (leesbare tekst 'HUNGER' in de pan); 2470602 (lijkt sterk op het al gebruikte 2470600). Op geen van de foto's is een hapjespan of inductie te zien; de alt-teksten noemen dat niet. 1816721 en 2424510 tonen een koekenpan-achtige pan op het vuur.
