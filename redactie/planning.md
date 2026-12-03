@@ -43,7 +43,7 @@ Al klaar (niet opnieuw maken): /pannensets/ (H1), basis-pannen (H1.S02), hoeveel
 | 29 | 3 | H7 | gids | hapjespannen | Hub: Hapjespannen | – |  | gepubliceerd (2026-11-29, H7): /hapjespannen/ |
 | 30 | 3 | H7.S01 | koopgids | beste-hapjespan | Beste hapjespan | Hapjespannen | hapjespan, hapjespan deksel, hapjespan met deksel, beste hapjespan, beste hapjespan consumentenbond | afgedekt door /hapjespannen/ (vier hapjespannen naast elkaar, keuze per type en deksel; 'hapjespan' is het hoofdzoekwoord van de gids; 1-12-2026) |
 | 31 | 3 | H7.S02 | koopgids | beste-hapjespan-klein-of-groot-formaat | Beste hapjespan (klein of groot formaat) | Hapjespannen | hapjespan 28 cm, hapjespan 28cm, hapjespan 24 cm, grote hapjespan, hapjespan 30 cm | gepubliceerd (2026-12-01, H7.S02): /blog/hapjespan-maat/ |
-| 32 | 3 | H7.S03 | koopgids | beste-hapjespan-voor-inductie | Beste hapjespan (voor inductie) | Hapjespannen | inductie hapjespan, hapjespan inductie 28 cm | open |
+| 32 | 3 | H7.S03 | koopgids | beste-hapjespan-voor-inductie | Beste hapjespan (voor inductie) | Hapjespannen | inductie hapjespan, hapjespan inductie 28 cm | gepubliceerd (2026-12-03, H7.S03): /blog/hapjespan-inductie/ |
 | 33 | 3 | H7.S04 | koopgids | beste-hapjespan-elektrisch | Beste hapjespan (elektrisch) | Hapjespannen | elektrische hapjespan, hapjespan elektrisch, elektrische hapjespan camping | open |
 | 34 | 3 | H7.S05 | koopgids | beste-hapjespan-rvs | Beste hapjespan (RVS) | Hapjespannen | hapjespan roestvrij staal, hapjespan rvs | open |
 | 35 | 3 | H7.S06 | koopgids | beste-hapjespan-gietijzer | Beste hapjespan (gietijzer) | Hapjespannen | gietijzer hapjespan, gietijzeren hapjespan | open |
