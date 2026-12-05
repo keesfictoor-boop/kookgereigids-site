@@ -196,3 +196,12 @@ Afgewezen hapjespan-maat (01-12-2026): 1271991, 4970255 en 4343863 al eerder geb
 | hapjespan-inductie-kipcurry.jpg | 4472507 | RitaE | hapjespan-inductie |
 
 Afgewezen hapjespan-inductie (03-12-2026): 2568486, 3597348, 4482643, 338139 en 820012 al eerder gebruikt; 3504372 (leesbare tekst 'HUNGER' in de pan); 2470602 (lijkt sterk op het al gebruikte 2470600). Op geen van de foto's is een hapjespan of inductie te zien; de alt-teksten noemen dat niet. 1816721 en 2424510 tonen een koekenpan-achtige pan op het vuur.
+
+| Bestand (public/assets/) | Pixabay-id | Fotograaf | Gebruikt op |
+|---|---|---|---|
+| elektrische-hapjespan-hapjes.jpg | 1206687 | TheUjulala | elektrische-hapjespan (hoofdfoto) |
+| elektrische-hapjespan-paella.jpg | 2428945 | Einladung_zum_Essen | elektrische-hapjespan |
+| elektrische-hapjespan-curry.jpg | 7249247 | joannawielgosz | elektrische-hapjespan |
+| elektrische-hapjespan-stekker.jpg | 7493583 | analogicus | elektrische-hapjespan |
+
+Afgewezen elektrische-hapjespan (05-12-2026): 2788677 (camper met mogelijk merklogo op de grille); 3285062 (leesbare tekst 'save energy' op de stekker). Op geen van de foto's is een elektrische hapjespan te zien; de alt-teksten noemen dat niet. 2428945 toont het rijstgerecht in een kom, niet in een pan.

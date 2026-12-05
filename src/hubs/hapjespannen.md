@@ -123,7 +123,7 @@ Let ook op de bodem. Kies een kookzone die ongeveer even groot is als de bodem v
 
 Een elektrische hapjespan heeft een eigen verwarming en een stekker. Je hebt dus geen kookplaat nodig. De warmte stel je in met een thermostaat aan het snoer, vaak in een paar standen. Het deksel heeft meestal een gaatje waar de stoom uit kan.
 
-Dat is handig als extra pan: op een verjaardag houd je er hapjes in warm op tafel, en als je kookplaat vol staat, maak je er een eenpansgerecht in. Elektrische hapjespannen zijn meestal groot, met een deksel van 30 of 40 cm. Het nadeel: hij neemt veel ruimte in de kast in, en hij heeft meestal een antiaanbaklaag. Voor dagelijks koken op een gewone kookplaat is een gewone hapjespan praktischer. Volg voor het schoonmaken de handleiding.
+Dat is handig als extra pan: op een verjaardag houd je er hapjes in warm op tafel, en als je kookplaat vol staat, maak je er een eenpansgerecht in. Elektrische hapjespannen zijn meestal groot, met een deksel van 30 of 40 cm. Het nadeel: hij neemt veel ruimte in de kast in, en hij heeft meestal een antiaanbaklaag. Voor dagelijks koken op een gewone kookplaat is een gewone hapjespan praktischer. Volg voor het schoonmaken de handleiding. Waar je op let bij maat, laag, schoonmaken en de camping, lees je in [elektrische hapjespan](/blog/elektrische-hapjespan/).
 
 ## Zit er PFAS in een hapjespan?
 
