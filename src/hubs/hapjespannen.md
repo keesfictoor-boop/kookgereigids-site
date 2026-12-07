@@ -65,7 +65,7 @@ Het verschil tussen de materialen zelf lees je in [RVS, gietijzer of aluminium](
 
 RVS (roestvrij staal) heeft geen antiaanbaklaag die kan slijten. Je kunt er een metalen spatel in gebruiken, en krasjes kunnen geen kwaad. Een goede RVS-pan heeft een dikke bodem met een laag aluminium erin. Die verdeelt de warmte, zodat de saus niet in het midden aanbrandt.
 
-Het nadeel: eten kan aanbakken. Dat voorkom je door de pan op middelhoog vuur warm te laten worden, samen met de olie of boter. Leg vlees of groenten erin en laat ze even liggen. Zodra er een bruin korstje is, laten ze vanzelf los. Meer over bakken in RVS lees je bij de [koekenpan kiezen](/blog/koekenpan-kiezen/).
+Het nadeel: eten kan aanbakken. Dat voorkom je door de pan op middelhoog vuur warm te laten worden, samen met de olie of boter. Leg vlees of groenten erin en laat ze even liggen. Zodra er een bruin korstje is, laten ze vanzelf los. Meer over bakken in RVS lees je bij de [koekenpan kiezen](/blog/koekenpan-kiezen/). Waar je op let bij een hapjespan van RVS, lees je in [RVS-hapjespan kiezen](/blog/hapjespan-rvs/).
 
 [[product:demeyere-apollo7-sauteerpan-28]]
 

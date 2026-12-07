@@ -205,3 +205,12 @@ Afgewezen hapjespan-inductie (03-12-2026): 2568486, 3597348, 4482643, 338139 en 
 | elektrische-hapjespan-stekker.jpg | 7493583 | analogicus | elektrische-hapjespan |
 
 Afgewezen elektrische-hapjespan (05-12-2026): 2788677 (camper met mogelijk merklogo op de grille); 3285062 (leesbare tekst 'save energy' op de stekker). Op geen van de foto's is een elektrische hapjespan te zien; de alt-teksten noemen dat niet. 2428945 toont het rijstgerecht in een kom, niet in een pan.
+
+| Bestand (public/assets/) | Pixabay-id | Fotograaf | Gebruikt op |
+|---|---|---|---|
+| hapjespan-rvs-deksel-stoom.jpg | 5979696 | scratsmacker | hapjespan-rvs (hoofdfoto) |
+| hapjespan-rvs-glazen-deksel.jpg | 5129201 | scratsmacker | hapjespan-rvs |
+| hapjespan-rvs-blussen.jpg | 4422946 | YvonneHuijbens | hapjespan-rvs |
+| hapjespan-rvs-tomaatjes.jpg | 1271989 | Hans | hapjespan-rvs |
+
+Afgewezen hapjespan-rvs (07-12-2026): 5342898, 544071, 554068, 6398053 al eerder gebruikt of afgewezen; 1045771 (ovenschaal, geen pan); 550482 (onduidelijk sfeerbeeld met lensflare); 6086568 (pan met antiaanbaklaag en schort met print); 58669 (niet nodig). Op geen van de foto's is een RVS-hapjespan te zien; de hoofdfoto toont een RVS-kookpan, de alt-teksten noemen geen hapjespan of merk. Op 4422946 is alleen een hand en onderarm te zien, geen herkenbaar persoon.

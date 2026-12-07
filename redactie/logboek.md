@@ -344,3 +344,16 @@ Per run: datum, onderwerp en slug, gebruikte bronnen (kort), aantal controlerond
 - **Controle:** ronde 1 GOEDGEKEURD (0 moet; natuurlijkheid 8). Alle bronnen geopend.
 - **Uitslag:** gepubliceerd op `main` zoals beoordeeld.
 - **Beter-punten (niet verwerkt):** (1) 'gratis bij de milieustraat': de Rijksoverheid-pagina zegt niet dat de milieustraat gratis is (verschilt per gemeente); beter zonder 'gratis'; (2) 1400 W staat niet in de brief (wel in dit logboek); (3) literindeling in de tabel, 'multipan' en 'en de oven' hebben geen eigen bron in de brief; (4) openingsalinea vertelt hoe het is uitgezocht en is wat stroef ('Een gewone hapjespan staat daar gewoon op'); inkorten.
+
+## 07-12-2026 – hapjespan-rvs (H7.S05, cloudroutine)
+
+- **Onderwerp:** RVS-hapjespan kiezen: waar let je op en hoe kook je erin? Slug `hapjespan-rvs`, URL: /blog/hapjespan-rvs/
+- **Planning:** H7.S05 was de eerste open regel; gids /hapjespannen/ is gepubliceerd. De gids had één alinea over RVS en /blog/koekenpan-rvs/ gaat over koekenpannen, dus geen 'afgedekt door'.
+- **Bronnen:** zie redactie/briefs/H7.S05-hapjespan-rvs.md (Zwilling/Demeyere onderhoud en FAQ, Zwilling pansaus en panmaat, America's Test Kitchen, Coolblue magneettest, Voedingscentrum oliën, bol-productinfo). Nikkel via de vaste formulering efsa_nikkel_2020 (opnieuw gelezen via PMC7643711, ongewijzigd); geen nieuwe OFFICIEEL-regel nodig.
+- **Wetenschap:** profiel H7 bekeken; één zoekopdracht met het script ('stainless steel cookware nickel chromium leaching tomato sauce', Europe PMC en OpenAlex, sleutel werkte). Geen nieuwe publicatie gebruikt (EFSA meldt tegenstrijdige onderzoeken over zure gerechten; tekst blijft bij de EFSA-strekking).
+- **Producten:** bol-verbinding getest: werkt. `ververs --alleen-met-foto --schrijf`: alles ok, niets verdwenen. Nieuw: lacor-chef-classic-sauteuse-24, tefal-infinite-hapjespan-24, kela-flavoria-serveerpan-28; bestaand: demeyere-apollo7-sauteerpan-28, demeyere-5plus-hapjespan-24. Kaarten: Demeyere 5-Plus (na lagen tot in de rand) en Kela (na twee grepen).
+- **Foto's:** Pixabay werkte. 5979696, 5129201, 4422946, 1271989; afgewezen kandidaten in fotobronnen.md.
+- **Interne links toegevoegd in:** /hapjespannen/ (linkzin in de RVS-alinea en spokes-lijst in de zijbalk).
+- **Controle:** ronde 1 AFGEKEURD (1 moet: toegevoegde gezinsgewoonte 'zo'n eenpansgerecht komt vaak voorbij'; natuurlijkheid 8). Verwerkt, plus enkele beter-punten (Apollo 'ruim 4 l' wegens tegenstrijdige inhoud 4 l/4,8 l op bol, bodemvergelijking, Tefal-maat, brief aangevuld). Ronde 2 (nieuwe agent) GOEDGEKEURD (0 moet; natuurlijkheid 8). Alle bronnen geopend.
+- **Uitslag:** gepubliceerd op `main` zoals beoordeeld.
+- **Beter-punten (niet verwerkt):** (1) metalen spatel/krasjes en 'vooral na de oven' bij warme grepen staan niet expliciet in de brieftabel (wel gesteund door Zwilling-onderhoudspagina); (2) 'RVS alleen verdeelt de warmte niet goed' heeft geen letterlijke bron (ATK: reageert traag); (3) 'De Lacor heeft een schuinere rand dan de rest' is niet te controleren voor Tefal en Kela; beter 'een schuine rand'; (4) 'door de week weinig tijd' iets specifieker dan het toegestane feit; (5) 'niet getest' staat drie keer; (6) metaomschrijving belooft 'de beste' terwijl het artikel er geen aanwijst; (7) tomaatjesfoto toont een donkere pan onder de kop over RVS.
