@@ -7,7 +7,7 @@ import { getPosts } from '../lib/posts';
 import ProductList from '../components/ProductList.astro';
 
 // Hub-pagina (pijler Hapjespannen): de tekst staat in src/hubs/hapjespannen.md, de artikelen eronder komen uit de blog.
-const spokes = ['hapjespan-maat', 'hapjespan-inductie', 'elektrische-hapjespan', 'hapjespan-rvs', 'basis-pannen', 'koekenpan-kiezen', 'pan-per-gerecht', 'rvs-gietijzer-aluminium', 'koekenpan-keramisch', 'pannen-inductie', 'pan-trekt-krom', 'aangebrande-pan-schoonmaken'];
+const spokes = ['hapjespan-maat', 'hapjespan-inductie', 'elektrische-hapjespan', 'hapjespan-rvs', 'hapjespan-gietijzer', 'basis-pannen', 'koekenpan-kiezen', 'pan-per-gerecht', 'rvs-gietijzer-aluminium', 'koekenpan-keramisch', 'pannen-inductie', 'pan-trekt-krom', 'aangebrande-pan-schoonmaken'];
 const posts = (await getPosts()).filter((p) => spokes.includes(p.id));
 
 const jsonLd = {

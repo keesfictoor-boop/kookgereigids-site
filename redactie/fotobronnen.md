@@ -214,3 +214,12 @@ Afgewezen elektrische-hapjespan (05-12-2026): 2788677 (camper met mogelijk merkl
 | hapjespan-rvs-tomaatjes.jpg | 1271989 | Hans | hapjespan-rvs |
 
 Afgewezen hapjespan-rvs (07-12-2026): 5342898, 544071, 554068, 6398053 al eerder gebruikt of afgewezen; 1045771 (ovenschaal, geen pan); 550482 (onduidelijk sfeerbeeld met lensflare); 6086568 (pan met antiaanbaklaag en schort met print); 58669 (niet nodig). Op geen van de foto's is een RVS-hapjespan te zien; de hoofdfoto toont een RVS-kookpan, de alt-teksten noemen geen hapjespan of merk. Op 4422946 is alleen een hand en onderarm te zien, geen herkenbaar persoon.
+
+| Bestand (public/assets/) | Pixabay-id | Fotograaf | Gebruikt op |
+|---|---|---|---|
+| hapjespan-gietijzer-hamburgers.jpg | 356170 | HomeMaker | hapjespan-gietijzer (hoofdfoto) |
+| hapjespan-gietijzer-banaan.jpg | 1448901 | ponce_photography | hapjespan-gietijzer |
+| hapjespan-gietijzer-groenten.jpg | 3646586 | marijana1 | hapjespan-gietijzer |
+| hapjespan-gietijzer-pannetjes.jpg | 6983494 | u_soicv2t6w4 | hapjespan-gietijzer |
+
+Afgewezen hapjespan-gietijzer (09-12-2026): 2846139 (merklogo op de steel); 1090142 (leesbare tekst en merk op deksel en knop); 5279118, 2387692 en 4731567 (pan met zichtbare antiaanbaklaag, past niet bij gietijzer); 3677597 (te donker); 183157 (frituren in een wok, past niet); 6660815, 10390527, 3809713, 5003890 al eerder gebruikt. Op geen van de foto's is zeker een gietijzeren hapjespan te zien: de hoofdfoto en de bananenfoto tonen een zwarte ijzeren koekenpan, 6983494 kleine donkere serveerpannetjes met twee grepen (materiaal onbekend), 3646586 alleen groenten. De alt-teksten noemen geen gietijzer of merk.

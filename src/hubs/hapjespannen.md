@@ -87,7 +87,7 @@ Een gietijzeren hapjespan houdt de warmte lang vast. Leg je er koud vlees in, da
 
 ![Shakshuka met eieren en peterselie in een kleine zwarte ijzeren pan](/assets/gietijzer-pan-shakshuka.jpg)
 
-Het nadeel is het gewicht. Een volle gietijzeren pan van 28 cm til je niet even met één hand op. Hoe je zo'n pan inbrandt en schoonhoudt, lees je in [een gietijzeren pan onderhouden](/blog/gietijzeren-pan-onderhouden/). Alles over gietijzer staat in de gids [gietijzeren pannen](/gietijzeren-pannen/).
+Het nadeel is het gewicht. Een volle gietijzeren pan van 28 cm til je niet even met één hand op. Hoe je zo'n pan inbrandt en schoonhoudt, lees je in [een gietijzeren pan onderhouden](/blog/gietijzeren-pan-onderhouden/). Kaal of geëmailleerd, en vijf gietijzeren hapjespannen naast elkaar, lees je in [gietijzeren hapjespan kiezen](/blog/hapjespan-gietijzer/). Alles over gietijzer staat in de gids [gietijzeren pannen](/gietijzeren-pannen/).
 
 ## Welke maat hapjespan heb je nodig?
 

@@ -444,7 +444,7 @@
       "kort": "Antiaanbaklaag die tegen metalen spatels kan, met deksel met stoomopening; ook voor inductie.",
       "winkel": "bol",
       "url": "https://www.bol.com/nl/nl/p/tefal-ultimate-g32132-hapjespan-24-cm-deksel/9300000238721687/",
-      "afbeelding": "https://media.s-bol.com/QznZ9WZwyQxq/JZlYO32/550x404.jpg",
+      "afbeelding": null,
       "ean": "3168430379169"
     },
     "debuyer-mineralb-black-hapjespan-28": {
@@ -510,6 +510,38 @@
       "url": "https://www.bol.com/nl/nl/p/flavoria-serveerpan-van-roestvrij-staal-28-x-8-cm-4-7-l/9300000384590494/",
       "afbeelding": "https://media.s-bol.com/A3nE6Z038opO/NODE9Kz/550x304.jpg",
       "ean": "4025457102073"
+    },
+    "isenvi-byron-emaille-hapjespan-28": {
+      "naam": "ISENVI Byron geëmailleerde hapjespan 28 cm",
+      "kort": "Geëmailleerd gietijzer met deksel; hoef je niet in te branden, oven tot 250 °C.",
+      "winkel": "bol",
+      "url": "https://www.bol.com/nl/nl/p/isenvi-byron-gietijzeren-emaille-hapjespan-met-deksel-28-cm-geschikt-voor-inductie-pfas-ptfe-vrij/9300000274586340/",
+      "afbeelding": "https://media.s-bol.com/moXJQpJv6POR/L8n54Q4/550x389.jpg",
+      "ean": "6150705073084"
+    },
+    "kela-calido-braadpan-laag-28": {
+      "naam": "Kela Calido lage braadpan 28 cm",
+      "kort": "Lage pan van geëmailleerd gietijzer, 3,2 liter, met deksel; oven tot 300 °C, niet in de vaatwasser.",
+      "winkel": "bol",
+      "url": "https://www.bol.com/nl/nl/p/braadpan-gietijzer-laag-zwart-28-cm-kela-calido/9300000113691273/",
+      "afbeelding": "https://media.s-bol.com/NABYBD4Vw48L/PZ1Vk54/550x385.jpg",
+      "ean": "4025457124686"
+    },
+    "lecreuset-gietijzer-pan-28": {
+      "naam": "Le Creuset pan voor dagelijks gebruik 28 cm",
+      "kort": "Geëmailleerd gietijzer, 3,2 liter, ruim 8 cm diep, met grote grepen; weegt 4,2 kilo.",
+      "winkel": "bol",
+      "url": "https://www.bol.com/nl/nl/p/le-creuset-gietijzeren-hapjespan-28-cm-3-2-liter-oranjerood/9300000189958850/",
+      "afbeelding": "https://media.s-bol.com/84lVZrDw2Q6g/71Jz1Ly/550x300.jpg",
+      "ean": "0024147335443"
+    },
+    "maysternya-gietijzer-sauteerpan-24": {
+      "naam": "Maysternya gietijzeren sauteerpan 24 cm",
+      "kort": "Kaal gietijzer, 6 cm diep; zelf inbranden en met de hand afwassen.",
+      "winkel": "bol",
+      "url": "https://www.bol.com/nl/nl/p/maysternya-gietijzeren-hapjespan-o-24-x-6-cm-gietijzeren-pan-voor-alle-warmtebronnen-metalen-handvat-zwart/9300000151084601/",
+      "afbeelding": "https://media.s-bol.com/J5yPrkD0Orjg/VPYjkZv/550x550.jpg",
+      "ean": "8720587217494"
     }
   }
 }
