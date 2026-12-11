@@ -223,3 +223,12 @@ Afgewezen hapjespan-rvs (07-12-2026): 5342898, 544071, 554068, 6398053 al eerder
 | hapjespan-gietijzer-pannetjes.jpg | 6983494 | u_soicv2t6w4 | hapjespan-gietijzer |
 
 Afgewezen hapjespan-gietijzer (09-12-2026): 2846139 (merklogo op de steel); 1090142 (leesbare tekst en merk op deksel en knop); 5279118, 2387692 en 4731567 (pan met zichtbare antiaanbaklaag, past niet bij gietijzer); 3677597 (te donker); 183157 (frituren in een wok, past niet); 6660815, 10390527, 3809713, 5003890 al eerder gebruikt. Op geen van de foto's is zeker een gietijzeren hapjespan te zien: de hoofdfoto en de bananenfoto tonen een zwarte ijzeren koekenpan, 6983494 kleine donkere serveerpannetjes met twee grepen (materiaal onbekend), 3646586 alleen groenten. De alt-teksten noemen geen gietijzer of merk.
+
+| Bestand (public/assets/) | Pixabay-id | Fotograaf | Gebruikt op |
+|---|---|---|---|
+| hapjespan-keramisch-shakshuka.jpg | 2955104 | DanielaElenaTentis | hapjespan-keramisch (hoofdfoto) |
+| hapjespan-keramisch-ei-groenten.jpg | 3492264 | Engin_Akyurt | hapjespan-keramisch |
+| hapjespan-keramisch-cantharellen.jpg | 6541140 | monika1607 | hapjespan-keramisch |
+| hapjespan-keramisch-kip.jpg | 4278879 | wilkoszenator | hapjespan-keramisch |
+
+Afgewezen hapjespan-keramisch (11-12-2026): 2428933 (rijstgerecht in een kom, lijkt sterk op het al gebruikte 2428945 van dezelfde fotograaf); 3925538 (ovenschaal in restaurant, geen pan); 4913007 (rode koekenpan, opgooien past niet); 4453928 (sfeerbeeld aan tafel, pan klein in beeld). Op geen van de foto's is zeker een keramische hapjespan te zien: het zijn pannen met een donkere, gladde laag of een donkere pan (materiaal onbekend). De alt-teksten noemen geen keramisch of merk.

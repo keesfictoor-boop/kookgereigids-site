@@ -77,7 +77,7 @@ De meeste hapjespannen in de winkel zijn van aluminium met een antiaanbaklaag. Z
 
 ### Keramisch: zonder PTFE, wel korter mee
 
-Een keramische laag is een antiaanbaklaag zonder PTFE (de stof die je kent als teflon). Eten laat in het begin goed los. Toch laat eten op een keramische laag meestal minder goed los dan op een gewone antiaanbaklaag, en na slijtage gaat dat sneller achteruit. Een keramische pan is daardoor waarschijnlijk eerder aan vervanging toe. Bak op laag tot middelhoog vuur, laat de pan afkoelen voor je hem afwast en gebruik een zachte spons. Meer daarover lees je bij de [keramische koekenpan](/blog/koekenpan-keramisch/).
+Een keramische laag is een antiaanbaklaag zonder PTFE (de stof die je kent als teflon). Eten laat in het begin goed los. Toch laat eten op een keramische laag meestal minder goed los dan op een gewone antiaanbaklaag, en na slijtage gaat dat sneller achteruit. Een keramische pan is daardoor waarschijnlijk eerder aan vervanging toe. Bak op laag tot middelhoog vuur, laat de pan afkoelen voor je hem afwast en gebruik een zachte spons. Meer daarover lees je bij de [keramische koekenpan](/blog/koekenpan-keramisch/). Vijf keramische hapjespannen naast elkaar staan in [keramische hapjespan kiezen](/blog/hapjespan-keramisch/).
 
 Er zijn ook pannen met een keramische laag tussen een honingraat van RVS. Die zijn steviger tegen krassen, maar het blijft een laag die kan slijten.
 

@@ -47,7 +47,7 @@ Al klaar (niet opnieuw maken): /pannensets/ (H1), basis-pannen (H1.S02), hoeveel
 | 33 | 3 | H7.S04 | koopgids | beste-hapjespan-elektrisch | Beste hapjespan (elektrisch) | Hapjespannen | elektrische hapjespan, hapjespan elektrisch, elektrische hapjespan camping | gepubliceerd (2026-12-05, H7.S04): /blog/elektrische-hapjespan/ |
 | 34 | 3 | H7.S05 | koopgids | beste-hapjespan-rvs | Beste hapjespan (RVS) | Hapjespannen | hapjespan roestvrij staal, hapjespan rvs | gepubliceerd (2026-12-07, H7.S05): /blog/hapjespan-rvs/ |
 | 35 | 3 | H7.S06 | koopgids | beste-hapjespan-gietijzer | Beste hapjespan (gietijzer) | Hapjespannen | gietijzer hapjespan, gietijzeren hapjespan | gepubliceerd (2026-12-09, H7.S06): /blog/hapjespan-gietijzer/ |
-| 36 | 3 | H7.S07 | koopgids | beste-hapjespan-keramisch | Beste hapjespan (keramisch) | Hapjespannen | hapjespan keramisch, keramische hapjespan | open |
+| 36 | 3 | H7.S07 | koopgids | beste-hapjespan-keramisch | Beste hapjespan (keramisch) | Hapjespannen | hapjespan keramisch, keramische hapjespan | gepubliceerd (2026-12-11, H7.S07): /blog/hapjespan-keramisch/ |
 | 37 | 3 | H7.S08 | vraag | wat-is-een-hapjespan | Wat is een hapjespan? | Hapjespannen | Wat is een hapjespan?, Wat is het verschil tussen een hapjespan en een braadpan?, Wat is het verschil tussen een soeppan en een kookpan?, Waar gebruik je een braadpan voor?, Welke hapjespan is de beste? | open |
 | 38 | 3 | H4 | gids | gezonde-pannen | Hub: Gezonde pannen: PFAS, teflon en keramisch | – |  | open |
 | 39 | 3 | H4.S01 | koopgids | beste-pfas-vrije-pan | Beste pfas-vrije pan | Gezonde pannen: PFAS, teflon en keramisch | pfas vrije pan, koekenpan zonder pfas, pannenset pfas-vrij, pfas vrije koekenpan, pannenset zonder pfas | open |
