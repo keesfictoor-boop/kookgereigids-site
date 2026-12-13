@@ -36,7 +36,7 @@ Wil je een pan die tientallen jaren meegaat, kies dan een pan zonder coating. Wa
 
 ## Keramisch of PTFE: wat is het verschil?
 
-Beide zijn antiaanbaklagen. PTFE is de klassieke laag, beter bekend als teflon. Daar zitten PFAS in. Keramische lagen worden meestal zonder PFAS gemaakt. Dat staat niet altijd op het etiket, dus 'PFAS-vrij' op de doos is een belofte van de maker. Twijfel je, vraag het dan na bij de fabrikant.
+Beide zijn antiaanbaklagen. PTFE is de klassieke laag, beter bekend als teflon. Daar zitten PFAS in. Keramische lagen worden meestal zonder PFAS gemaakt. Dat staat niet altijd op het etiket, dus 'PFAS-vrij' op de doos is een belofte van de maker. Twijfel je, vraag het dan na bij de fabrikant. Hoe keramisch zich verhoudt tot RVS, gietijzer en andere pannen zonder teflon, lees je in de gids [gezonde pannen](/gezonde-pannen/).
 
 In het gebruik is het verschil vooral dit: een PTFE-pan laat eten meestal net iets makkelijker los en blijft dat langer doen. Een keramische laag gaat sneller achteruit, zeker na krassen en vaatwasserbeurten. Wil je zo min mogelijk gedoe met de laag, dan is PTFE makkelijker. Wil je geen PTFE, dan is keramisch de logische keuze, met wat meer zorg.
 

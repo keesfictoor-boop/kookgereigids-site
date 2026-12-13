@@ -232,3 +232,12 @@ Afgewezen hapjespan-gietijzer (09-12-2026): 2846139 (merklogo op de steel); 1090
 | hapjespan-keramisch-kip.jpg | 4278879 | wilkoszenator | hapjespan-keramisch |
 
 Afgewezen hapjespan-keramisch (11-12-2026): 2428933 (rijstgerecht in een kom, lijkt sterk op het al gebruikte 2428945 van dezelfde fotograaf); 3925538 (ovenschaal in restaurant, geen pan); 4913007 (rode koekenpan, opgooien past niet); 4453928 (sfeerbeeld aan tafel, pan klein in beeld). Op geen van de foto's is zeker een keramische hapjespan te zien: het zijn pannen met een donkere, gladde laag of een donkere pan (materiaal onbekend). De alt-teksten noemen geen keramisch of merk.
+
+| Bestand (public/assets/) | Pixabay-id | Fotograaf | Gebruikt op |
+|---|---|---|---|
+| gezonde-pannen-rvs-paprika.jpg | 516044 | Baohm | /gezonde-pannen/ (hoofdfoto) |
+| gezonde-pannen-roerbak-pan.jpg | 4452837 | hidepose | /gezonde-pannen/ |
+| gezonde-pannen-ei-pan.jpg | 4074826 | tidtee2015 | /gezonde-pannen/ |
+| gezonde-pannen-bonenstoof.jpg | 5181818 | gylmarkc | /gezonde-pannen/ |
+
+Afgewezen gezonde-pannen (13-12-2026): 58670 (merklogo op de steel); 2943443 (leesbare tekst op dozen); 7556613 (lijkt AI-gegenereerd); 2808678 (omelet op een bord, geen pan); 3083122 (merknaam op een blender); 398968 (niet nodig). Op geen van de foto's is zeker te zien van welk materiaal de pan is, behalve de RVS-pan op de hoofdfoto en de kale metalen pan met eieren; de alt-teksten noemen geen teflon, keramisch of merk.
