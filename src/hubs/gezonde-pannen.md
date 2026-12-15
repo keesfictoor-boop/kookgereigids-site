@@ -43,7 +43,7 @@ Op dozen zie je vaak 'PFOA-vrij'. PFOA is één stof uit de PFAS-groep die vroeg
 
 ### Op het etiket zie je het niet
 
-Niet in elke pan met een antiaanbaklaag zitten PFAS, maar het etiket laat dat niet zien. Twijfel je, vraag het dan aan de fabrikant. 'PFAS-vrij' op een doos is een bewering van de maker. Een keurmerk ervoor heb ik niet gevonden.
+Niet in elke pan met een antiaanbaklaag zitten PFAS, maar het etiket laat dat niet zien. Twijfel je, vraag het dan aan de fabrikant. 'PFAS-vrij' op een doos is een bewering van de maker. Een keurmerk ervoor heb ik niet gevonden. Hoe je een teflonpan in de winkel herkent en welke PFAS-vrije pan bij je past, lees je in [PFAS-vrije pan kopen](/blog/pfas-vrije-pan/).
 
 ## Is een pan met teflon schadelijk?
 

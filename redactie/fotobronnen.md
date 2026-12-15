@@ -241,3 +241,8 @@ Afgewezen hapjespan-keramisch (11-12-2026): 2428933 (rijstgerecht in een kom, li
 | gezonde-pannen-bonenstoof.jpg | 5181818 | gylmarkc | /gezonde-pannen/ |
 
 Afgewezen gezonde-pannen (13-12-2026): 58670 (merklogo op de steel); 2943443 (leesbare tekst op dozen); 7556613 (lijkt AI-gegenereerd); 2808678 (omelet op een bord, geen pan); 3083122 (merknaam op een blender); 398968 (niet nodig). Op geen van de foto's is zeker te zien van welk materiaal de pan is, behalve de RVS-pan op de hoofdfoto en de kale metalen pan met eieren; de alt-teksten noemen geen teflon, keramisch of merk.
+| pfas-vrije-pan-wok-groenten.jpg | 1835367 | Pexels | pfas-vrije-pan (hoofdfoto) |
+| pfas-vrije-pan-paddenstoelen.jpg | 4577843 | fotoblend | pfas-vrije-pan |
+| pfas-vrije-pan-gehaktballen.jpg | 4659350 | skyradar | pfas-vrije-pan |
+
+Afgewezen pfas-vrije-pan (15-12-2026): 10331662 (lijkt AI-gegenereerd: gestileerde pannenkoeken); 3773134 (soep in een aardewerken schaal, geen pan); 4094493 (vrijstaande pan met zwarte strepen als achtergrond); 1734538 en 5181845 (gerecht op een bord, geen pan); 1141444 (niet nodig). 1835367 komt uit dezelfde reeks als 1835369 (basis-pannen) maar is een andere foto. De alt-teksten noemen geen teflon, keramisch of merk.
