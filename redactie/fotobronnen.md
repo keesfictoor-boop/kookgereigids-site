@@ -246,3 +246,8 @@ Afgewezen gezonde-pannen (13-12-2026): 58670 (merklogo op de steel); 2943443 (le
 | pfas-vrije-pan-gehaktballen.jpg | 4659350 | skyradar | pfas-vrije-pan |
 
 Afgewezen pfas-vrije-pan (15-12-2026): 10331662 (lijkt AI-gegenereerd: gestileerde pannenkoeken); 3773134 (soep in een aardewerken schaal, geen pan); 4094493 (vrijstaande pan met zwarte strepen als achtergrond); 1734538 en 5181845 (gerecht op een bord, geen pan); 1141444 (niet nodig). 1835367 komt uit dezelfde reeks als 1835369 (basis-pannen) maar is een andere foto. De alt-teksten noemen geen teflon, keramisch of merk.
+| keramische-pan-omelet.jpg | 933514 | tookapic | keramische-pan (hoofdfoto) |
+| keramische-pan-groenten.jpg | 3238149 | manfredrichter | keramische-pan |
+| keramische-pan-kookplaat.jpg | 2269533 | rkit | keramische-pan |
+
+Afgewezen keramische-pan (17-12-2026): 6974224 (RVS-steelpan op een glazen kookplaat, maar vage tekst op de rand van de kookplaat, mogelijk een merknaam); 2616194 (bestand met transparantie, niet nodig); 7057530 (mand met aardappels, pan op de achtergrond; niet nodig). De alt-teksten noemen geen keramisch of merk, behalve de kookplaatfoto (de tags zeggen 'keramische kookplaat').

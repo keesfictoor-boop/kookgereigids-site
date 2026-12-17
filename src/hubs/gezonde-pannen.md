@@ -79,7 +79,7 @@ Zo gaat hij langer mee:
 3. Was hem met de hand, met een zachte spons.
 4. Laat hem afkoelen voor je hem onder de kraan houdt.
 
-Waar je op let bij het kopen, lees je in [keramische koekenpan](/blog/koekenpan-keramisch/) en [keramische hapjespan kiezen](/blog/hapjespan-keramisch/).
+Waar je op let bij het kopen, lees je in [keramische koekenpan](/blog/koekenpan-keramisch/) en [keramische hapjespan kiezen](/blog/hapjespan-keramisch/). Waarom een keramische pan gaat aanbakken en wat je eraan doet, staat in [keramische pan: welke kies je](/blog/keramische-pan/).
 
 [[product:demeyere-ceraforce-koekenpan-28]]
 
