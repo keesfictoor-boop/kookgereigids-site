@@ -251,3 +251,8 @@ Afgewezen pfas-vrije-pan (15-12-2026): 10331662 (lijkt AI-gegenereerd: gestileer
 | keramische-pan-kookplaat.jpg | 2269533 | rkit | keramische-pan |
 
 Afgewezen keramische-pan (17-12-2026): 6974224 (RVS-steelpan op een glazen kookplaat, maar vage tekst op de rand van de kookplaat, mogelijk een merknaam); 2616194 (bestand met transparantie, niet nodig); 7057530 (mand met aardappels, pan op de achtergrond; niet nodig). De alt-teksten noemen geen keramisch of merk, behalve de kookplaatfoto (de tags zeggen 'keramische kookplaat').
+| rvs-pan-plakt-olie.jpg | 592317 | Hans | rvs-pan-plakt (hoofdfoto) |
+| rvs-pan-plakt-spiegelei.jpg | 703904 | Eisenmenger | rvs-pan-plakt |
+| rvs-pan-plakt-tomaatjes-prei.jpg | 1271988 | Hans | rvs-pan-plakt |
+
+Afgewezen rvs-pan-plakt (19-12-2026): 592309 (zelfde reeks als de hoofdfoto, lijkt er te veel op); 592336 (frituurtest met een stokje, past niet); 640530 (merklogo op de pan); 1351304 en 7627 (rommelig, niet nodig). De hoofdfoto toont een RVS-pan; het spiegelei en de tomaatjes liggen in een donkere pan (materiaal onbekend, sfeerbeeld). De alt-teksten noemen bij die twee geen RVS of merk.

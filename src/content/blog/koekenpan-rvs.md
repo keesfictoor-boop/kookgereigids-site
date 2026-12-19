@@ -77,7 +77,7 @@ De Tefal is de voordeligste van de vijf. Wil je een pan voor het hele gezin, kij
 4. **Leg het eten erin en laat het liggen.** Vlees en vis laten meestal vanzelf los als er een korstje is. Trek er niet aan.
 5. **Plakt het toch?** Zet het vuur iets lager en doe er een klein beetje vet bij.
 
-Hoger dan middelhoog is meestal niet nodig. Laat een lege RVS-pan ook niet lang op een hete plaat staan. Dan kan hij verkleuren en in het ergste geval krom trekken. Meer over bakken op hoog vuur staat in [welke pannen tegen hoge temperaturen kunnen](/blog/pannen-hoge-temperatuur/).
+Hoe je ziet dat de pan warm genoeg is en hoe je ei, vlees en vis aanpakt, lees je in [RVS-pan plakt? Zo voorkom je dat eten aanbakt](/blog/rvs-pan-plakt/). Hoger dan middelhoog is meestal niet nodig. Laat een lege RVS-pan ook niet lang op een hete plaat staan. Dan kan hij verkleuren en in het ergste geval krom trekken. Meer over bakken op hoog vuur staat in [welke pannen tegen hoge temperaturen kunnen](/blog/pannen-hoge-temperatuur/).
 
 [[product:tefal-virtuoso-koekenpan-24]]
 

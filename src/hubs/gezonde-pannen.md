@@ -95,7 +95,7 @@ RVS (roestvrij staal) heeft geen laag die kan slijten. Je kunt er een metalen sp
 
 Heb je een nikkelallergie? Overleg dan met je huisarts of dermatoloog welke pannen voor jou het beste zijn.
 
-Het nadeel van RVS: eten kan aanbakken. Dat voorkom je door de pan eerst goed warm te laten worden, met wat olie of boter. Hoe dat werkt, lees je in [RVS-koekenpan](/blog/koekenpan-rvs/).
+Het nadeel van RVS: eten kan aanbakken. Dat voorkom je door de pan eerst goed warm te laten worden, met wat olie of boter. Hoe dat werkt, lees je in [RVS-koekenpan](/blog/koekenpan-rvs/) en in [RVS-pan plakt?](/blog/rvs-pan-plakt/).
 
 ![Twee gebakken eieren met worst in een kale metalen pan met grepen](/assets/gezonde-pannen-ei-pan.jpg)
 
