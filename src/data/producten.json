@@ -204,7 +204,7 @@
       "kort": "RVS met een meerlaagse bodem en een binnenkant zonder klinknagels; geschikt voor inductie.",
       "winkel": "bol",
       "url": "https://www.bol.com/nl/nl/p/patelnia-zwilling-pro-65128-240-0-indukcja-stal-nierdzewna-24-cm/9300000167383267/",
-      "afbeelding": "https://media.s-bol.com/20RPjJ1qm68N/pgMBDYX/550x198.jpg",
+      "afbeelding": null,
       "ean": "4009839530593"
     },
     "debuyer-affinity-koekenpan-28": {
@@ -566,6 +566,22 @@
       "url": "https://www.bol.com/nl/nl/p/greenpan-cambridge-hapjespan-met-deksel-28cm-brons-inductie-pfas-vrij/9200000083444397/",
       "afbeelding": "https://media.s-bol.com/vyY01yZAj0D5/PNEY461/550x492.jpg",
       "ean": "4895156645979"
+    },
+    "demeyere-apollo7-braadpan-24": {
+      "naam": "Demeyere Apollo 7 braadpan 24 cm",
+      "kort": "RVS met zeven lagen en aluminium tot in de rand, 3,3 liter, met glazen deksel; zonder antiaanbaklaag.",
+      "winkel": "bol",
+      "url": "https://www.bol.com/nl/nl/p/demeyere-apollo-7-braadpan-met-glasdeksel-24cm-glasdeksel/9200000021555517/",
+      "afbeelding": "https://media.s-bol.com/NQxMpW0kD6v/550x304.jpg",
+      "ean": "5412191544242"
+    },
+    "greenpan-barcelona-kookpan-24": {
+      "naam": "GreenPan Barcelona kookpan 24 cm",
+      "kort": "Dik aluminium met keramische antiaanbaklaag, 5,1 liter, glazen deksel; inductie en oven tot 220 °C.",
+      "winkel": "bol",
+      "url": "https://www.bol.com/nl/nl/p/greenpan-barcelona-keramische-soeppan-24-cm-met-glazen-deksel/9200000109332003/",
+      "afbeelding": "https://media.s-bol.com/Lk9l161zqXl4/Z6K2Xz6/550x391.jpg",
+      "ean": "4895156638995"
     }
   }
 }

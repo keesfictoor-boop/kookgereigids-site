@@ -256,3 +256,12 @@ Afgewezen keramische-pan (17-12-2026): 6974224 (RVS-steelpan op een glazen kookp
 | rvs-pan-plakt-tomaatjes-prei.jpg | 1271988 | Hans | rvs-pan-plakt |
 
 Afgewezen rvs-pan-plakt (19-12-2026): 592309 (zelfde reeks als de hoofdfoto, lijkt er te veel op); 592336 (frituurtest met een stokje, past niet); 640530 (merklogo op de pan); 1351304 en 7627 (rommelig, niet nodig). De hoofdfoto toont een RVS-pan; het spiegelei en de tomaatjes liggen in een donkere pan (materiaal onbekend, sfeerbeeld). De alt-teksten noemen bij die twee geen RVS of merk.
+
+| Bestand (public/assets/) | Pixabay-id | Fotograaf | Gebruikt op |
+|---|---|---|---|
+| braadpan-kippensoep.jpg | 7791115 | guvo59 | /braadpannen/ (hoofdfoto) |
+| braadpan-stoofpot-rundvlees.jpg | 3393172 | roymungez1 | /braadpannen/ |
+| braadpan-rundvleesstoof.jpg | 6930432 | zweifelsfreimitb | /braadpannen/ |
+| braadpan-kipstoof.jpg | 749365 | jyleen21 | /braadpannen/ |
+
+Afgewezen braadpannen (21-12-2026): 1090143 (rode geëmailleerde pannen, maar leesbare krijttekst en reliëf met merknaam op de deksels); 4992003 (stoofvlees in een kom met een opvallend gekleurd motief, niet nodig). De hoofdfoto toont een geëmailleerde pan (staal of gietijzer is niet te zien); de stoofpot staat in een grote metalen pan (materiaal niet zeker). De alt-teksten noemen geen gietijzer, RVS of merk.

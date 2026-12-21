@@ -53,7 +53,7 @@ Een gietijzeren koekenpan heet ook wel skillet. Hij is fijn voor vlees, gebakken
 
 ### Braadpan of stoofpan
 
-Een gietijzeren braadpan (in het Engels dutch oven of cocotte) is een hoge pan met een zwaar deksel. Daarin stoof je vlees, maak je soep of zet je een ovenschotel in de oven. Kijk naar de inhoud in liters: reken ongeveer een liter per persoon. De meeste braadpannen zijn geëmailleerd, maar er zijn ook kale. Een pompoenpan is een braadpan in de vorm van een pompoen. Hij kookt hetzelfde, het gaat om de vorm.
+Een gietijzeren braadpan (in het Engels dutch oven of cocotte) is een hoge pan met een zwaar deksel. Daarin stoof je vlees, maak je soep of zet je een ovenschotel in de oven. Kijk naar de inhoud in liters: reken ongeveer een liter per persoon. De meeste braadpannen zijn geëmailleerd, maar er zijn ook kale. Een pompoenpan is een braadpan in de vorm van een pompoen. Hij kookt hetzelfde, het gaat om de vorm. Welke maat en welk materiaal bij jou past, lees je in [braadpan kiezen](/braadpannen/).
 
 [[product:hage-stoofpan-gietijzer-45]]
 

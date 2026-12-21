@@ -46,7 +46,7 @@ Een hapjespan is handig voor alles wat je eerst bakt en daarna laat sudderen. Bi
 
 In het weekend proberen we ook tussen de middag warm te eten. Ook daarvoor is één pan met een deksel praktisch: je warmt er restjes in op of maakt snel iets met wat er nog ligt.
 
-Wanneer is een andere pan handiger? Voor een gebakken ei of pannenkoeken pak je liever een koekenpan: de lage rand maakt het omdraaien makkelijker. En voor stoofvlees dat uren moet pruttelen in veel vocht is een braadpan met een diepere wand beter. Heb je weinig ruimte in de kast? Dan kan een hapjespan met deksel een koekenpan voor een groot deel vervangen. Andersom lukt dat minder goed.
+Wanneer is een andere pan handiger? Voor een gebakken ei of pannenkoeken pak je liever een koekenpan: de lage rand maakt het omdraaien makkelijker. En voor stoofvlees dat uren moet pruttelen in veel vocht is een [braadpan](/braadpannen/) met een diepere wand beter. Heb je weinig ruimte in de kast? Dan kan een hapjespan met deksel een koekenpan voor een groot deel vervangen. Andersom lukt dat minder goed.
 
 ## Welk materiaal past bij jou?
 
