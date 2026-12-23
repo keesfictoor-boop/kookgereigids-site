@@ -265,3 +265,9 @@ Afgewezen rvs-pan-plakt (19-12-2026): 592309 (zelfde reeks als de hoofdfoto, lij
 | braadpan-kipstoof.jpg | 749365 | jyleen21 | /braadpannen/ |
 
 Afgewezen braadpannen (21-12-2026): 1090143 (rode geëmailleerde pannen, maar leesbare krijttekst en reliëf met merknaam op de deksels); 4992003 (stoofvlees in een kom met een opvallend gekleurd motief, niet nodig). De hoofdfoto toont een geëmailleerde pan (staal of gietijzer is niet te zien); de stoofpot staat in een grote metalen pan (materiaal niet zeker). De alt-teksten noemen geen gietijzer, RVS of merk.
+| braadpan-gietijzer-goulash.jpg | 3502645 | RitaE | braadpan-gietijzer (hoofdfoto) |
+| braadpan-gietijzer-stoofvlees.jpg | 1798858 | BlackRiv | braadpan-gietijzer |
+| braadpan-gietijzer-brood.jpg | 821503 | fancycrave1 | braadpan-gietijzer |
+| braadpan-gietijzer-kampvuur.jpg | 1645207 | ArmbrustAnna | braadpan-gietijzer |
+
+Afgewezen braadpan-gietijzer (23-12-2026): 1246010 (pan in houtvuur, niet nodig naast de ketelfoto); 4864090 (tag 'le creuset', merk); bekeken en niet gekozen: 3502510, 5033973, 609781, 1090137. De hoofdfoto toont goulash in een kom (sfeerbeeld); bij de ketel boven het vuur is niet zeker te zien of die van gietijzer is, daarom 'ketel' in de alt-tekst. Op de broodfoto zijn alleen handen te zien, geen gezicht.

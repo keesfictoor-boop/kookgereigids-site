@@ -188,7 +188,7 @@
       "kort": "RVS zonder coating met een bodem die de warmte verdeelt; inductie, oven tot 250 °C en vaatwasser.",
       "winkel": "bol",
       "url": "https://www.bol.com/nl/nl/p/wmf-profi-koekenpan-o-24-cm/9200000077125803/",
-      "afbeelding": "https://media.s-bol.com/DLYj7PVWwzox/qxqBxN0/550x138.jpg",
+      "afbeelding": null,
       "ean": "4000530649607"
     },
     "demeyere-classico3-koekenpan-28": {
@@ -582,6 +582,30 @@
       "url": "https://www.bol.com/nl/nl/p/greenpan-barcelona-keramische-soeppan-24-cm-met-glazen-deksel/9200000109332003/",
       "afbeelding": "https://media.s-bol.com/Lk9l161zqXl4/Z6K2Xz6/550x391.jpg",
       "ean": "4895156638995"
+    },
+    "bk-bourgogne-braadpan-28": {
+      "naam": "BK Bourgogne braadpan 28 cm",
+      "kort": "Geëmailleerd gietijzer, 6,7 liter, witte binnenkant en gietijzeren deksel met druipringen; inductie en oven tot 230 °C.",
+      "winkel": "bol",
+      "url": "https://www.bol.com/nl/nl/p/bk-bourgogne-braadpan-o28-cm-jet-black/9200000082374699/",
+      "afbeelding": "https://media.s-bol.com/gPYv8KGXxAB9/m1xOrE/550x370.jpg",
+      "ean": "8718311311808"
+    },
+    "lecreuset-signature-ovaal-29": {
+      "naam": "Le Creuset Signature ovale braadpan 29 cm",
+      "kort": "Ovale pan van geëmailleerd gietijzer, 4,7 liter, mat zwarte emaille; alle warmtebronnen inclusief inductie en de oven.",
+      "winkel": "bol",
+      "url": "https://www.bol.com/nl/nl/p/le-creuset-gietijzeren-ovale-braadpan-mat-zwart-29cm-4-7l/9200000039354209/",
+      "afbeelding": "https://media.s-bol.com/yzp3oKPDYpAE/A2wmnP/550x312.jpg",
+      "ean": "0024147261926"
+    },
+    "lodge-camp-dutch-oven-25": {
+      "naam": "Lodge Deep Camp Dutch oven 25 cm",
+      "kort": "Kaal gietijzer met pootjes en hengsel, ongeveer 4,7 liter, voor in het vuur; deksel ook als grillplaat, niet in de vaatwasser.",
+      "winkel": "bol",
+      "url": "https://www.bol.com/nl/nl/p/lodge-logic-deep-camp-dutch-oven-o-25cm/9200000050123380/",
+      "afbeelding": "https://media.s-bol.com/R7kEoR57OkME/AB3WR3/550x589.jpg",
+      "ean": "0075536381107"
     }
   }
 }

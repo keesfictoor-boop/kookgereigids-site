@@ -61,7 +61,7 @@ Gietijzer wordt langzaam warm, maar houdt die warmte daarna lang vast. Leg je ko
 
 De binnenkant is vaak wit of mat zwart. Mat zwart emaille wordt na een tijd donkerder, en eten laat dan beter los. Kijk ook naar het deksel. Sommige braadpannen hebben noppen of ringen aan de binnenkant van het deksel. Het vocht dat opstijgt, druppelt daarlangs terug op het gerecht.
 
-Het nadeel is het gewicht. Een gietijzeren braadpan van 26 cm weegt al snel 5 kilo of meer, en dan zit er nog niets in. Hoe je kaal en geëmailleerd gietijzer verder kiest en verzorgt, lees je in de gids [gietijzeren pannen](/gietijzeren-pannen/).
+Het nadeel is het gewicht. Een gietijzeren braadpan van 26 cm weegt al snel 5 kilo of meer, en dan zit er nog niets in. Welke maat en binnenkant je kiest, lees je in [gietijzeren braadpan kiezen](/blog/braadpan-gietijzer/). Hoe je kaal en geëmailleerd gietijzer verder kiest en verzorgt, lees je in de gids [gietijzeren pannen](/gietijzeren-pannen/).
 
 [[product:bk-bourgogne-braadpan-24]]
 
